@@ -50,7 +50,7 @@ function CheckoutPage() {
 
   // Bank Details from DB or Fallback
   const [bankDetails, setBankDetails] = useState<BankDetails>({
-    bank_name: "Bank Alfalah",
+    bank_name: "Bank Alfalah ",
     account_title: "Syed Ali komail",
     account_number: "57135003030515",
     iban: "PK23ALFH5713005003030515",
